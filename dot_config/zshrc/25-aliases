@@ -20,29 +20,11 @@ alias wifi='nmtui'
 alias cleanup='~/.config/ml4w/scripts/cleanup.sh'
 
 # -----------------------------------------------------
-# ML4W Apps
-# -----------------------------------------------------
-alias ml4w='com.ml4w.welcome'
-alias ml4w-settings='com.ml4w.dotfilessettings'
-alias ml4w-hyprland='com.ml4w.hyprland.settings'
-alias ml4w-options='ml4w-hyprland-setup -m options'
-alias ml4w-sidebar='ags toggle sidebar'
-alias ml4w-diagnosis='~/.config/hypr/scripts/diagnosis.sh'
-alias ml4w-hyprland-diagnosis='~/.config/hypr/scripts/diagnosis.sh'
-alias ml4w-qtile-diagnosis='~/.config/ml4w/qtile/scripts/diagnosis.sh'
-alias ml4w-update='~/.config/ml4w/update.sh'
-
-# -----------------------------------------------------
 # Window Managers
 # -----------------------------------------------------
 
 alias Qtile='startx'
 # Hyprland with Hyprland
-
-# -----------------------------------------------------
-# Scripts
-# -----------------------------------------------------
-alias ascii='~/.config/ml4w/scripts/figlet.sh'
 
 # -----------------------------------------------------
 # System
