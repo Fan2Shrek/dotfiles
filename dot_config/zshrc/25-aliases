@@ -24,16 +24,16 @@ alias cleanup='~/.config/ml4w/scripts/cleanup.sh'
 # -----------------------------------------------------
 
 alias Qtile='startx'
-# Hyprland with Hyprland
 
 # -----------------------------------------------------
 # System
 # -----------------------------------------------------
 alias update-grub='sudo grub-mkconfig -o /boot/grub/grub.cfg'
 
-# -----------------------------------------------------
-# Qtile
-# -----------------------------------------------------
-alias res1='xrandr --output DisplayPort-0 --mode 2560x1440 --rate 120'
-alias res2='xrandr --output DisplayPort-0 --mode 1920x1080 --rate 120'
-alias setkb='setxkbmap de;echo "Keyboard set back to de."'
+alias dc='docker compose'
+alias dp='dc exec php'
+alias zshparam='vi ~/.zshrc'
+alias jose="dp bin/console"
+alias lg="lazygit"
+alias nvimconf="cd ~/.config/nvim && nvim"
+alias gll='git log --graph --pretty=format:'\''%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'\'' --abbrev-commit'
