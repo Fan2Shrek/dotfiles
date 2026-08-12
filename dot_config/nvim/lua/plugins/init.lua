@@ -1,9 +1,5 @@
 return {
 	{
-		"hrsh7th/nvim-cmp",
-		event = "InsertEnter",
-	},
-	{
 		"mason-org/mason.nvim",
 		lazy = false,
 		opts = {},

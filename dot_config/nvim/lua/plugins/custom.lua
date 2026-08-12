@@ -35,7 +35,7 @@ return {
 			return require("configs.treesitter")
 		end,
 	},
-	{ 'wakatime/vim-wakatime', lazy = false },
+	-- { 'wakatime/vim-wakatime', lazy = false },
 	{
 		"stevearc/conform.nvim",
 		-- event = 'BufWritePre', -- uncomment for format on save
@@ -126,7 +126,7 @@ return {
 			-- your configuration comes here
 			-- or leave it empty to use the default settings
 			-- refer to the configuration section below
-			dashboard = { example = "advanced" },
+			dashboard = { example = "doom" },
 			indent = { enabled = true },
 			input = { enabled = true },
 			notifier = { enabled = true },
@@ -170,10 +170,8 @@ return {
 	},
 	{
 		"cocopon/iceberg.vim",
-		lazy = false,
-		config = function()
-			vim.cmd("colorscheme iceberg")
-		end,
+		lazy = true,
+		priority = 1000,
 	},
 	{
 		"chentoast/marks.nvim",
